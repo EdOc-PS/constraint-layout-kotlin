@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ATV_ConstraintLayout</string>
+    <string name="now">Now</string>
+    <string name="create_route">CREATE ROUTE</string>
+    <string name="departAt">Depart at</string>
+    <string name="location">Location</string>
+    <string name="destination">Destination</string>
+</resources>
